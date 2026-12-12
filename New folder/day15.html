@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book World</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f1e9;
+        }
+
+        header {
+            background-color: #493323;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #76543b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 16px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #e8d8c3;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            color: #493323;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            background-color: #493323;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .books {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .book-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .book {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .book img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .book h3 {
+            margin: 12px 0;
+            color: #493323;
+        }
+
+        .book p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #493323;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Book World</h1>
+        <p>Your Favourite Place for Reading</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Discover Your Next Favourite Book</h2>
+        <p>Explore amazing stories and expand your knowledge.</p>
+        <button onclick="location.href='#books'">
+            Explore Books
+        </button>
+    </section>
+
+    <section class="books" id="books">
+        <h2>Popular Books</h2>
+
+        <div class="book-container">
+
+            <div class="book">
+                <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400" alt="Book">
+                <h3>Story Books</h3>
+                <p>Price: ₹299</p>
+                <p>Enjoy interesting stories.</p>
+            </div>
+
+            <div class="book">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400" alt="Book">
+                <h3>Knowledge Books</h3>
+                <p>Price: ₹399</p>
+                <p>Learn something new every day.</p>
+            </div>
+
+            <div class="book">
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400" alt="Book">
+                <h3>Adventure Books</h3>
+                <p>Price: ₹249</p>
+                <p>Explore exciting adventures.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 Book World | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
