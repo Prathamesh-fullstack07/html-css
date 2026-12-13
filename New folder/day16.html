@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Study Planner</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f2;
+        }
+
+        header {
+            background-color: #355c4b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #294a3b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .welcome h2 {
+            color: #355c4b;
+            font-size: 28px;
+        }
+
+        .welcome p {
+            color: #555;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        .task-box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .task {
+            background-color: white;
+            width: 230px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 7px #ddd;
+        }
+
+        .task h3 {
+            color: #355c4b;
+        }
+
+        .task p {
+            color: #666;
+        }
+
+        .task button {
+            background-color: #355c4b;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .task button:hover {
+            background-color: #527c66;
+        }
+
+        .about {
+            background-color: #e2ebe4;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 30px;
+        }
+
+        footer {
+            background-color: #294a3b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Study Planner</h1>
+        <p>Plan Your Day, Achieve Your Goals</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#tasks">My Tasks</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <section class="welcome">
+        <h2>Welcome Back, Student!</h2>
+        <p>Make your study time more productive and organized.</p>
+    </section>
+
+    <div class="container" id="tasks">
+
+        <h2 style="text-align:center;">Today's Study Plan</h2>
+
+        <div class="task-box">
+
+            <div class="task">
+                <h3>HTML Practice</h3>
+                <p>Time: 9:00 AM</p>
+                <p>Practice basic HTML tags.</p>
+                <button onclick="alert('HTML task selected!')">
+                    Start Task
+                </button>
+            </div>
+
+            <div class="task">
+                <h3>Python Learning</h3>
+                <p>Time: 11:00 AM</p>
+                <p>Learn functions and loops.</p>
+                <button onclick="alert('Python task selected!')">
+                    Start Task
+                </button>
+            </div>
+
+            <div class="task">
+                <h3>SQL Practice</h3>
+                <p>Time: 2:00 PM</p>
+                <p>Practice SQL queries.</p>
+                <button onclick="alert('SQL task selected!')">
+                    Start Task
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="about" id="about">
+        <h2>About This Planner</h2>
+        <p>This website helps students organize their daily study activities.</p>
+        <p>Stay focused, manage your time and keep learning!</p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Study Planner</p>
+    </footer>
+
+</body>
+</html>
