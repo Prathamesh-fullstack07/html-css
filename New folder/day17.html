@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BookNest - Book Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f3ee;
+        }
+
+        header {
+            background-color: #263b32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #38594a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .banner {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #e4e8dc;
+        }
+
+        .banner h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .books {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .book-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .book {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .book img {
+            width: 130px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .book h3 {
+            margin: 12px 0;
+        }
+
+        .book p {
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        button {
+            background-color: #38594a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #263b32;
+        }
+
+        footer {
+            background-color: #263b32;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>BookNest</h1>
+        <p>Your favourite place for books</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="banner">
+        <h2>Discover Your Next Favourite Book</h2>
+        <p>Explore stories, knowledge and imagination.</p>
+    </section>
+
+    <section class="books" id="books">
+        <h2>Popular Books</h2>
+
+        <div class="book-container">
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/10521270-M.jpg" alt="Book cover">
+                <h3>Atomic Habits</h3>
+                <p>Price: ₹299</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/8231856-M.jpg" alt="Book cover">
+                <h3>The Alchemist</h3>
+                <p>Price: ₹249</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/12547191-M.jpg" alt="Book cover">
+                <h3>Think Like a Monk</h3>
+                <p>Price: ₹349</p>
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="banner" id="about">
+        <h2>About BookNest</h2>
+        <p>We bring readers and great books together.</p>
+    </section>
+
+    <footer id="contact">
+        <p>Contact: booknest@example.com</p>
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
