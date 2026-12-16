@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Planner</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #345995;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #264477;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        .welcome {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .welcome h2 {
+            color: #345995;
+            margin-bottom: 10px;
+        }
+
+        .subjects {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 200px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .card h3 {
+            color: #345995;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        button {
+            background-color: #345995;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #264477;
+        }
+
+        footer {
+            background-color: #345995;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Study Planner</h1>
+        <p>Plan Your Studies, Achieve Your Goals</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="welcome" id="about">
+            <h2>Welcome Back, Student!</h2>
+            <p>Stay organized and make every day productive.
+            Keep learning and work towards your goals.</p>
+            <button>Start Learning</button>
+        </section>
+
+        <h2 style="margin-bottom: 20px;" id="subjects">
+            My Subjects
+        </h2>
+
+        <section class="subjects">
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Learn programming concepts and practice coding.</p>
+                <button>View Subject</button>
+            </div>
+
+            <div class="card">
+                <h3>DBMS</h3>
+                <p>Study databases, SQL queries and relationships.</p>
+                <button>View Subject</button>
+            </div>
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+                <button>View Subject</button>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Study Planner | Keep Learning!</p>
+    </footer>
+
+</body>
+</html>
