@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Book Store</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f1ea;
+        }
+
+        header {
+            background-color: #54372a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #795548;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .main {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .books {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .book {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .book img {
+            width: 120px;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .book button {
+            background-color: #54372a;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #54372a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Book Store</h1>
+        <p>Find Your Next Favourite Book</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Books</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="main">
+        <h2>Welcome to Our Book Store</h2>
+        <p>Explore our collection of interesting books.</p>
+    </div>
+
+    <div class="books">
+
+        <div class="book">
+            <img src="https://placehold.co/120x150/795548/ffffff?text=Novel" alt="Novel">
+            <h3>The Secret Garden</h3>
+            <p>Price: ₹299</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://placehold.co/120x150/795548/ffffff?text=Story" alt="Story">
+            <h3>Story Book</h3>
+            <p>Price: ₹199</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://placehold.co/120x150/795548/ffffff?text=Novel" alt="Novel">
+            <h3>Dream World</h3>
+            <p>Price: ₹249</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Book Store | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
