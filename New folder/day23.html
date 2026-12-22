@@ -1,0 +1,204 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Corner</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf3;
+            color: #333;
+        }
+
+        header {
+            background-color: #d35400;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .hero {
+            background-color: #f8c471;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            background-color: #d35400;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .menu {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            margin-bottom: 25px;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .food {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .food h3 {
+            margin: 12px 0;
+            color: #d35400;
+        }
+
+        .food p {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-weight: bold;
+        }
+
+        .about {
+            background-color: #fce4d6;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .about p {
+            max-width: 650px;
+            margin: 15px auto;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h2 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Food Corner</h1>
+        <p>Fresh Food, Happy Mood!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Food Corner</h2>
+        <p>Enjoy delicious food made with fresh ingredients.</p>
+        <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+            Explore Menu
+        </button>
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Our Popular Food</h2>
+
+        <div class="food-container">
+
+            <div class="food">
+                <h3>Cheese Pizza</h3>
+                <p>Delicious pizza with extra cheese.</p>
+                <p class="price">₹199</p>
+            </div>
+
+            <div class="food">
+                <h3>Veg Burger</h3>
+                <p>Fresh burger with crispy vegetables.</p>
+                <p class="price">₹99</p>
+            </div>
+
+            <div class="food">
+                <h3>White Pasta</h3>
+                <p>Creamy pasta with delicious sauce.</p>
+                <p class="price">₹149</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Food Corner is a place where taste meets quality.
+            We prepare delicious meals using fresh ingredients
+            and serve our customers with love and care.
+        </p>
+    </section>
+
+    <footer id="contact">
+        <p>Contact: foodcorner@example.com</p>
+        <p>© 2026 Food Corner. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+```
