@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Treats</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f5;
+        }
+
+        header {
+            background-color: #8e4a5d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f2c6c2;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #542b38;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #ffe4df;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            color: #8e4a5d;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            background-color: #8e4a5d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .products {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .products h2 {
+            color: #8e4a5d;
+            margin-bottom: 25px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            margin: 12px 0;
+            color: #8e4a5d;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #8e4a5d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sweet Treats</h1>
+        <p>Happiness in Every Bite!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Desserts</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Make Your Day Sweeter</h2>
+        <p>Enjoy delicious cakes, cookies and fresh desserts.</p>
+        <button onclick="alert('Welcome to Sweet Treats!')">
+            Explore Now
+        </button>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Our Special Desserts</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate Cake">
+                <h3>Chocolate Cake</h3>
+                <p>Rich and creamy chocolate cake.</p>
+                <b>₹450</b>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Ice Cream">
+                <h3>Ice Cream</h3>
+                <p>Fresh and delicious ice cream.</p>
+                <b>₹120</b>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500" alt="Donuts">
+                <h3>Sweet Donuts</h3>
+                <p>Soft donuts with tasty toppings.</p>
+                <b>₹180</b>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="products" id="about">
+        <h2>About Us</h2>
+        <p>We make fresh and delicious desserts with love.</p>
+    </section>
+
+    <footer id="contact">
+        <p>Contact: sweettreats@example.com</p>
+        <p>© 2026 Sweet Treats. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
