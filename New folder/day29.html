@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Petals - Flower Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8fa;
+        }
+
+        header {
+            background-color: #d96b91;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #ffe3ed;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #fce0e9;
+        }
+
+        .hero h2 {
+            color: #a52f59;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #d96b91;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #a52f59;
+        }
+
+        .section {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .section h2 {
+            color: #a52f59;
+            margin-bottom: 30px;
+        }
+
+        .flowers {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .card h3 {
+            color: #d96b91;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #a52f59;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bloom & Petals</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="flowers.html">Flowers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Make Every Moment Bloom!</h2>
+        <p>Beautiful flowers for your beautiful memories.</p>
+        <a href="flowers.html" class="btn">Explore Flowers</a>
+    </section>
+
+    <section class="section">
+        <h2>Our Special Collections</h2>
+
+        <div class="flowers">
+
+            <div class="card">
+                <h3>🌹 Rose Collection</h3>
+                <p>Express your love with our beautiful roses.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌷 Tulip Collection</h3>
+                <p>Add happiness and colour to your special days.</p>
+            </div>
+
+            <div class="card">
+                <h3>💐 Flower Bouquets</h3>
+                <p>Beautiful bouquets for every celebration.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Bloom & Petals | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
